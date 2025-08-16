@@ -1,0 +1,127 @@
+{
+  "zahra": [
+    {
+      "matiere": "math",
+      "valeur": 15.0,
+      "date": "2025-07-27 17:14:16",
+      "professeur": "professeur"
+    }
+  ],
+  "1": [
+    {
+      "matiere": "math",
+      "valeur": 14.0,
+      "date": "2025-07-27 17:18:24",
+      "professeur": "professeur"
+    }
+  ],
+  "zah": [
+    {
+      "matiere": "logha",
+      "valeur": 15.0,
+      "date": "2025-07-27 17:32:40",
+      "professeur": "professeur"
+    },
+    {
+      "matiere": "m7",
+      "valeur": 15.0,
+      "date": "2025-07-28 12:11:04",
+      "professeur": "professeur"
+    },
+    {
+      "matiere": "m1",
+      "valeur": 14.0,
+      "date": "2025-07-28 18:06:17",
+      "professeur": "professeur"
+    }
+  ],
+  "e1": [
+    {
+      "matiere": "m1",
+      "valeur": 6.0,
+      "date": "2025-07-28 12:40:31",
+      "professeur": "professeur"
+    },
+    {
+      "matiere": "m2",
+      "valeur": 10.0,
+      "date": "2025-07-28 12:40:49",
+      "professeur": "professeur"
+    }
+  ],
+  "e2": [
+    {
+      "matiere": "m1",
+      "valeur": 5.0,
+      "date": "2025-07-28 12:41:04",
+      "professeur": "professeur"
+    },
+    {
+      "matiere": "m2",
+      "valeur": 10.0,
+      "date": "2025-07-28 12:41:40",
+      "professeur": "professeur"
+    }
+  ],
+  "ras": [
+    {
+      "matiere": "haz",
+      "valeur": 15.0,
+      "date": "2025-07-28 20:25:44",
+      "professeur": "professeur"
+    }
+  ],
+  "souad": [
+    {
+      "matiere": "x",
+      "valeur": 18.0,
+      "date": "2025-08-09 12:07:52",
+      "professeur": "professeur",
+      "etudiant": "souad"
+    },
+    {
+      "matiere": "module1",
+      "valeur": 16.0,
+      "date": "2025-08-09 15:19:06",
+      "professeur": "professeur",
+      "etudiant": "souad"
+    },
+    {
+      "matiere": "module2",
+      "valeur": 13.0,
+      "date": "2025-08-09 15:51:49",
+      "professeur": "professeur",
+      "etudiant": "souad"
+    },
+    {
+      "matiere": "module3",
+      "valeur": 10.0,
+      "date": "2025-08-11 19:28:44",
+      "professeur": "professeur",
+      "etudiant": "souad"
+    },
+    {
+      "matiere": "module3",
+      "valeur": 14.0,
+      "date": "2025-08-11 19:29:21",
+      "professeur": "professeur",
+      "etudiant": "souad"
+    },
+    {
+      "matiere": "module4",
+      "valeur": 13.0,
+      "date": "2025-08-11 19:31:03",
+      "professeur": "professeur",
+      "etudiant": "souad"
+    }
+  ],
+  "hanane": [
+    {
+      "matiere": "matière1",
+      "valeur": 14.0,
+      "date": "2025-08-10 16:29:19",
+      "professeur": "professeur",
+      "etudiant": "hanane"
+    }
+  ]
+}
